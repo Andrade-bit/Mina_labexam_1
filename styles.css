@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #97a3f0;
+}
+h1{
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+form {
+    width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+label {
+    display: block;
+    margin-bottom: 0px;
+    font-weight: bold;
+    
+}
+input[type="text"], input[type="email"], input[type="password"] {
+    width:  93%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+
+}
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #265e97;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #265e97;
+    text-decoration: none;
+}
+
